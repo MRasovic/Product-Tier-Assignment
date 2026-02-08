@@ -1,0 +1,6 @@
+venv/
+*.xls
+*.xlsx
+*.xlsx#
+*.docx
+*.docx#
